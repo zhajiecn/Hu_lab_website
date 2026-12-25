@@ -1,1 +1,1 @@
-Sitemap: https://zhajiecn.github.io/Hu_lab_website/sitemap.xml
+Sitemap: https://hulab.smart.org.cn/sitemap.xml
